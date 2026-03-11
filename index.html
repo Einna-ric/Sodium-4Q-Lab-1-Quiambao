@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>checkout calculator</title>
+
+    <meta charset="UTF-8">
+    <meta name="author" content="yna">
+</head>
+
+<body>
+    <h1> Welcome to Yna Store </h1>
+    
+    <div>cake - 20</div>
+    <div>Halo-Halo - 30</div>
+
+    <br><br>
+
+    <form name="checkout-form" action="checkout.html" onsubmit="return validateForm();">
+        <label for="userName">Enter your name:</label>
+        <input type="text" name="userName" id="userName" required>
+
+        <br><br>
+
+
+        <label></label>
+        <label for="cake">How many cake do you want?</label>
+        <input type="number" name="cake" id="cake" required>
+
+        <br><br>
+
+        <label for="haloHalo">How many halo-halo do you want?</label>
+        <input type="number" name="haloHalo" id="haloHalo">
+
+        <br><br>
+
+        <label for="money">How much money you have for payment:</label>
+        <input type="number" name="money" id="money" >
+
+        <br><br>
+
+        <button type="submit">submit</button>
+        <button type="reset">reset</button>
+
+        <script src="script.js"></script>
+    </form>
+</body>
+
+
+</html>
